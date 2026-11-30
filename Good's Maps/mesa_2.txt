@@ -68,3 +68,4 @@ P -134.6716, 1072.2134, 81.1354,  0, 0, 0,  1,  CoL:Sliver_of_Goru`kar's_Willows
 P 1096.5176, 1509.9723, 16.7439,  0, 0, 0,  1,  CoL:Thunderhorn_of_the_Tribe
 P 1025.5719, -1584.2083, 67.4025,  127, 0, 0,  2,  Green_Legion_Commander*
 P -48.7151, 576.1849, 180.5708,  127, 64, 0,  2,  Eat_Cake
+P -2493.5215, 228.5125, -8.8118,  127, 64, 0,  2,  Hunt_for_Vitrik
