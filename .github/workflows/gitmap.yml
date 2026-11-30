@@ -36,7 +36,7 @@ jobs:
             --data-urlencode "key=$KEY" -o "$w/listing.json"
           jq -r '.files[]
                  | select(.mimeType | test("zip"))
-                 | select(.name | test("screenshot"; "i") | not)
+                 | select(.name | test("screenshot|^logs"; "i") | not)
                  | [.id, .md5Checksum, .name] | @tsv' "$w/listing.json" > "$w/zips.tsv"
           n=$(wc -l < "$w/zips.tsv")
           [ "$n" -ge 4 ] || { echo "::error::only $n zips listed, refusing to continue"; exit 1; }
