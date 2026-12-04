@@ -7,7 +7,7 @@ P 2888.2051, 1145.4408, 15.1640,  127, 64, 0,  2,  Find_Granny_Smith
 P 2434.6692, -156.6207, 15.8917,  0, 0, 0,  2,  Threatening_Visge_(GS)
 P 1325.3821, -276.8115, 73.0168,  0, 0, 0,  2,  Dealer_of_Death_(GS)
 P 1965.2234, -1046.1664, 322.5039,  0, 0, 0,  2,  Portrait_of_King_Xorbb_(GS)
-P 3254.3289, 718.6064, 9.0712,  0, 0, 127,  2,  Kai'_phor_(Hippopodes_Fasction)
+P 3254.3289, 718.6064, 9.0712,  0, 0, 127,  2,  Kai'_phor_(Hippopodes_Faction)
 P 3221.7378, 713.9368, 9.6693,  0, 0, 127,  2,  Lae'_mor_(Dryad_Faction)
 P -430.9507, 1904.2117, 86.0826,  0, 0, 0,  2,  Dryads
 P 3059.1399, -3206.2996, 16.1674,  127, 64, 0,  2,  Scout_the_beach_side
